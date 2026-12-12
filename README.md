@@ -1,4 +1,33 @@
 
+<p align="center">
+  <a href="#home">Home</a> |
+  <a href="#features">Features</a> |
+  <a href="#installation">Installation</a> |
+  <a href="#api-documentation">API Docs</a> |
+  <a href="https://github.com/Pritamx4/Backend-postapp/wiki">Wiki</a>
+</p>
+
+---
+
+## Home
+
+Welcome to Backend Post App!
+
+## Features
+
+- Create posts
+- View posts
+- Update posts
+- Delete posts
+
+## Installation
+
+Follow the installation instructions below.
+
+## API Documentation
+
+Find API details in this section.
+
 # 📝 Backend Post App
 
 A full-stack Post Management Application built using **React, Node.js, Express.js, and MongoDB**. This application allows users to create, view, update, and delete posts through a simple and user-friendly interface.
