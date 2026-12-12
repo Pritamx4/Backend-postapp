@@ -1,14 +1,4 @@
 
-<p align="center">
-  <a href="#home">Home</a> |
-  <a href="#features">Features</a> |
-  <a href="#installation">Installation</a> |
-  <a href="#api-documentation">API Docs</a> |
-  <a href="https://github.com/Pritamx4/Backend-postapp/wiki">Wiki</a>
-</p>
-
----
-
 ## Home
 
 Welcome to Backend Post App!
